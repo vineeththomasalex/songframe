@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.impeccable/
+*.local
+*.log
+*.mp3
+*.wav
+*.lrc
+*.webm
+*.mp4
